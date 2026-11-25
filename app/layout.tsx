@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Montserrat } from "next/font/google";
+import { Header } from "@/components/header";
 import "./globals.css";
 
 const montserrat = Montserrat({
@@ -18,6 +19,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body
         className={`${montserrat.variable} font-sans bg-branco-institucional text-grafite`}
       >
+        <Header />
         {children}
       </body>
     </html>
