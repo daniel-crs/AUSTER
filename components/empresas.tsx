@@ -8,14 +8,14 @@ export function Empresas() {
         <h2 className="text-[22px] leading-tight font-semibold text-grafite lg:text-[26px]">
           {empresas.titulo}
         </h2>
-        <div className="overflow-x-auto lg:overflow-visible">
-          <ul className="flex w-max gap-4 lg:w-full lg:gap-6">
+        <div className="overflow-x-auto">
+          <ul className="flex w-max gap-4 lg:gap-6">
             {empresas.itens.map((empresa) => (
               <li
                 key={empresa.src}
-                className="flex w-[240px] shrink-0 flex-col items-center gap-4 bg-cinza-claro px-6 py-8 lg:w-auto lg:min-w-0 lg:flex-1"
+                className="flex w-[240px] shrink-0 flex-col items-center gap-2 bg-cinza-claro px-4 py-6 lg:aspect-square lg:justify-center"
               >
-                <div className="relative h-24 w-full">
+                <div className="relative h-24 w-24">
                   <Image
                     src={empresa.src}
                     alt={empresa.nome}

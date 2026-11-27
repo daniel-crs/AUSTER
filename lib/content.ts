@@ -84,12 +84,16 @@ export const atributos = {
 export const empresas = {
   titulo: "Empresas que confiam no nosso trabalho",
   itens: [
+    { nome: "ARCESP", src: "/empresas/arcesp.png" },
     { nome: "SUDASEG", src: "/empresas/sudaseg.png" },
     { nome: "EQ Grupo", src: "/empresas/EQgrupo.png" },
-    { nome: "Recíproca", src: "/empresas/Recíproca.png" },
+    { nome: "EQ Seguro", src: "/empresas/eqseguro.png" },
+    { nome: "EQUATORIAL", src: "/empresas/equatorial.png" },
+    { nome: "RECÍPROCA", src: "/empresas/Recíproca.png" },
     { nome: "SINAPP", src: "/empresas/SINAPP.png" },
-    { nome: "Aruana", src: "/empresas/aruana.png" },
+    { nome: "ARUANA", src: "/empresas/aruana.png" },
     { nome: "COMPREV", src: "/empresas/comprev.png" },
+    
   ],
 } as const;
 
