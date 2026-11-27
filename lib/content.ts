@@ -7,8 +7,8 @@ export const contato = {
     href: "https://wa.me/5561984089998",
   },
   email: {
-    rotulo: "E-mail alisson@austerbrasil.com",
-    href: "mailto:alisson@austerbrasil.com",
+    rotulo: "E-mail alisson@austergrc.com.br",
+    href: "mailto:alisson@austergrc.com.br",
   },
 } as const;
 
@@ -87,6 +87,9 @@ export const empresas = {
     { nome: "SUDASEG", src: "/empresas/sudaseg.png" },
     { nome: "EQ Grupo", src: "/empresas/EQgrupo.png" },
     { nome: "Recíproca", src: "/empresas/Recíproca.png" },
+    { nome: "SINAPP", src: "/empresas/SINAPP.png" },
+    { nome: "Aruana", src: "/empresas/aruana.png" },
+    { nome: "COMPREV", src: "/empresas/comprev.png" },
   ],
 } as const;
 
