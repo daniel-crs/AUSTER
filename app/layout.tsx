@@ -11,6 +11,10 @@ const montserrat = Montserrat({
 
 export const metadata: Metadata = {
   title: "Auster GRC Solutions",
+  icons: {
+    icon: { url: "/imgs/Logo.png", type: "image/png" },
+    shortcut: "/imgs/Logo.png",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
