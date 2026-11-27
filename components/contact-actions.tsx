@@ -7,10 +7,12 @@ export function ContactActions() {
   return (
     <div className="flex w-full flex-wrap items-center gap-4 lg:flex-nowrap">
       <a
-        href={contato.ligar.href}
+        href={contato.whatsapp.href}
+        target="_blank"
+        rel="noopener noreferrer"
         className={`${controle} border border-transparent bg-verde-profundo text-branco-institucional`}
       >
-        {contato.ligar.rotulo}
+        {contato.whatsapp.rotulo}
       </a>
       <a
         href={contato.email.href}

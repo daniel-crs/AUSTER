@@ -2,9 +2,9 @@ export const contato = {
   titulo: "CONTATO DIRETO",
   apoio:
     "Fale com Alisson Sousa, Diretor Técnico de Riscos e Compliance.",
-  ligar: {
-    rotulo: "Ligar (61) 98408-9998",
-    href: "tel:+5561984089998",
+  whatsapp: {
+    rotulo: "WhatsApp (61) 98408-9998",
+    href: "https://wa.me/5561984089998",
   },
   email: {
     rotulo: "E-mail alisson@austerbrasil.com",
